@@ -65,10 +65,12 @@ https://github.com/user-attachments/assets/7f31769c-3f94-4681-8404-779bb3f52064
 
 ### 🍎 macOS
 
-1. 맥에 든 칩에 맞는 파일 다운로드 (macOS 12 이상)
+1. 맥에 든 칩에 맞는 파일 다운로드 (macOS 13 이상)
    - **Apple Silicon**(M1 이후): `Omni-Video-Downloader-x.x.x-arm64.dmg`
    - **Intel**: `Omni-Video-Downloader-x.x.x-x64.dmg`
    - 칩 확인: 화면 왼쪽 위 **Apple 메뉴 → 이 Mac에 관하여**에서 "칩"에 Apple M으로 시작하는 이름이 보이면 Apple Silicon, "프로세서"에 Intel이 보이면 Intel입니다.
+   - **macOS 12를 쓰는 경우**: 1.22.0이 마지막 버전입니다. [v1.22.0 페이지](https://github.com/thoven-jun/omni-video-downloader-releases/releases/tag/v1.22.0)에서 칩에 맞는 파일을 받아 주세요. 1.23.0부터는 macOS 12에 설치할 수 없습니다.
+   - macOS 11 이하는 지원하지 않습니다.
 2. dmg를 열고 앱을 **Applications 폴더로 드래그**
 3. 처음 실행 시 **"확인되지 않은 개발자" 경고**가 뜹니다. 아래 방법으로 엽니다:
    - 응용 프로그램에서 앱을 **우클릭 → 열기 → 열기**
