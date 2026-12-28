@@ -32,6 +32,7 @@ https://github.com/user-attachments/assets/7f31769c-3f94-4681-8404-779bb3f52064
 - ✂️ **편집 프로그램 호환(H.264)** — 프리미어 등에서 바로 열리는 H.264(+AAC)로 저장. 1080p 이하는 손실 없이, 1440p 이상은 다운로드 후 자동 변환 (세부 설정에서 끌 수 있음)
 - 🎵 **음원 추출** — MP3 · M4A · WAV, 썸네일(앨범아트) 자동 삽입
 - 🖼️ **썸네일만 저장** — 영상 없이 표지 이미지(JPG)만
+- 📷 **인스타그램 사진·캐러셀 저장** — 사진 한 장, 여러 장, 사진과 영상이 섞인 게시물을 원본 크기로 저장
 - 🎞️ **장면 이미지 추출** — 장면(컷)마다 가장 선명한 프레임을 골라 이미지로 저장. 영상과 함께, 또는 이미지만(zip·폴더 선택). 가지고 있는 영상 파일도 앱 창에 끌어다 놓으면 추출 가능. 장면 전환이 없는 영상은 첫 장면 한 장.
 - 📝 **자막·대본 추출** — 자막이 있으면 SRT, **없으면 AI 음성 인식(STT)으로 대본 생성**
 - 🌐 **크롬 확장 연동** — 영상 페이지의 **'다운로드'** 버튼으로 앱에 바로 전달
@@ -48,7 +49,7 @@ https://github.com/user-attachments/assets/7f31769c-3f94-4681-8404-779bb3f52064
 | 플랫폼 | 지원 범위 | 비고 |
 |--------|-----------|-----------|
 | **YouTube** | 일반 영상 · Shorts |  |
-| **Instagram** | 게시물(피드) · 릴스 | 캐러셀 형태의 이미지/영상은 다운로드 불가 |
+| **Instagram** | 게시물(사진 · 캐러셀) · 릴스 | 스토리는 받을 수 없음 |
 | **TikTok** | 영상 · 카로셀 |  |
 
 ## ⬇️ 다운로드 & 설치
@@ -109,7 +110,7 @@ https://github.com/user-attachments/assets/7f31769c-3f94-4681-8404-779bb3f52064
 
 브라우저에서 보던 영상을 바로 앱으로 보낼 수 있습니다.
 
-1. [`omni-chrome-extension.zip`](https://github.com/thoven-jun/omni-video-downloader-releases/releases/download/chrome-extension-v1.3.2/omni-chrome-extension.zip) 다운로드 후 압축 해제 ([확장 릴리스 페이지](https://github.com/thoven-jun/omni-video-downloader-releases/releases/tag/chrome-extension-v1.3.2))
+1. [`omni-chrome-extension.zip`](https://github.com/thoven-jun/omni-video-downloader-releases/releases/download/chrome-extension-v1.4.0/omni-chrome-extension.zip) 다운로드 후 압축 해제 ([확장 릴리스 페이지](https://github.com/thoven-jun/omni-video-downloader-releases/releases/tag/chrome-extension-v1.4.0))
 2. Chrome 주소창에 `chrome://extensions` 입력
 3. 우측 상단 **개발자 모드** 켜기
 4. **압축 해제된 확장 프로그램을 로드합니다** → 압축 푼 폴더 선택
